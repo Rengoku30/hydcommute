@@ -1,0 +1,17 @@
+{
+  "name": "HydCommute — Hyderabad Multi-Stop Commute Comparator",
+  "short_name": "HydCommute",
+  "description": "Compare Hyderabad Metro, TGSRTC, MMTS, Petrol/Diesel/CNG/EV fuel, Uber, Ola, and Rapido across multi-stop trips.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF4DE",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
